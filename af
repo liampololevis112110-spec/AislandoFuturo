@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aislando Futuro - Lana de Oveja y Capacitación</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0; padding: 0;
+            background-color: #f0f4eb;
+            color: #344a2f;
+        }
+        header {
+            background-color: #6a9551;
+            color: white;
+            padding: 25px 15px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.12);
+        }
+        nav {
+            background-color: #4a6b33;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 12px 10px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1em;
+            padding: 8px 12px;
+            border-radius: 6px;
+            transition: background-color 0.3s ease;
+        }
+        nav a:hover {
+            background-color: #3a5122;
+        }
+        main {
+            max-width: 1000px;
+            margin: 30px auto;
+            background-color: white;
+            padding: 30px 40px;
+            border-radius: 10px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+        }
+        h1, h2 {
+            color: #4a6b33;
+        }
+        section {
+            margin-bottom: 35px;
+        }
+        .productos-lista {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .producto {
+            border: 1.5px solid #6a9551;
+            border-radius: 8px;
+            padding: 15px;
+            width: 280px;
+            text-align: center;
+            background-color: #eef4e7;
+            box-shadow: 0 2px 6px rgba(106,149,81,0.2);
+        }
+        .producto img {
+            width: 100%;
+            object-fit: cover;
+            border-radius: 6px;
+            margin-bottom: 10px;
+        }
+        .curso-lista {
+            list-style-type: none;
+            padding-left: 0;
+            max-width: 600px;
+            margin: auto;
+        }
+        .curso-lista li {
+            background-color: #d9e6ca;
+            margin-bottom: 10px;
+            padding: 12px 15px;
+            border-left: 5px solid #6a9551;
+            box-shadow: 0 1px 3px rgba(106,149,81,0.4);
+            font-weight: 600;
+        }
+        form {
+            max-width: 500px;
+            margin: 0 auto;
+            background-color: #e6f0d9;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(106,149,81,0.2);
+        }
+        label {
+            display: block;
+            font-weight: 700;
+            margin-bottom: 6px;
+            margin-top: 15px;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px 12px;
+            border: 2px solid #6a9551;
+            border-radius: 6px;
+            font-size: 1em;
+            resize: vertical;
+            transition: border-color 0.3s ease;
+        }
+        input:focus, textarea:focus {
+            border-color: #4a6b33;
+            outline: none;
+        }
+        button {
+            margin-top: 20px;
+            background-color: #6a9551;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            font-size: 1.1em;
+            font-weight: 700;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        button:hover {
+            background-color: #587f47;
+        }
+        footer {
+            background-color: #4a6b33;
+            color: white;
+            text-align: center;
+            padding: 18px 10px;
+            margin-top: 40px;
+            font-size: 0.9em;
+            box-shadow: 0 -3px 6px rgba(0,0,0,0.15);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Aislando Futuro</h1>
+        <p>Lana de oveja 100% natural con capacitaciones certificadas y asesoría continua</p>
+    </header>
+    <nav>
+        <a href="#productos">Productos</a>
+        <a href="#capacitaciones">Capacitaciones</a>
+        <a href="#asesoria">Asesoría</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+    <main>
+        <section id="productos">
+            <h2>Nuestros Productos</h2>
+            <div class="productos-lista">
+                <div class="producto">
+                    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Lana de oveja en rollo" />
+                    <h3>Lana de Oveja en Rollo</h3>
+                    <p>Ideal para aislamiento térmico en techos y paredes.</p>
+                    <p><strong>Precio:</strong> $12.500 por metro cuadrado</p>
+                </div>
+                <div class="producto">
+                    <img src="https://images.unsplash.com/photo-1514432324607-a09d9fca96de?auto=format&fit=crop&w=400&q=80" alt="Lana de oveja a granel" />
+                    <h3>Lana de Oveja a Granel</h3>
+                    <p>Ideal para proyectos grandes o relleno ecológico.</p>
+                    <p><strong>Precio:</strong> $10.000 por kilo</p>
+                </div>
+            </div>
+        </section>
+        <section id="capacitaciones">
+            <h2>Capacitaciones Certificadas</h2>
+            <p>Accede a nuestros cursos prácticos y teóricos para la instalación y uso eficiente de la lana de oveja.</p>
+            <ul class="curso-lista">
+                <li>Curso Básico: Introducción a la Lana de Oveja - 5 de Diciembre 2025</li>
+                <li>Curso Avanzado: Técnicas de Instalación - 10 de Diciembre 2025</li>
+                <li>Seminario Online: Beneficios Ecológicos y Técnicos - 15 de Diciembre 2025</li>
+            </ul>
+        </section>
+        <section id="asesoria">
+            <h2>Asesoría y Apoyo Continuo</h2>
+            <p>Estamos contigo en cada etapa. Nuestro equipo técnico te apoya en la selección del producto y te ofrece seguimiento postventa para asegurar el mejor resultado.</p>
+        </section>
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <form id="contactForm" onsubmit="return validarFormulario()">
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre" required minlength="3" />
+                
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" name="correo" required />
+                
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required minlength="10"></textarea>
+                
+                <button type="submit">Enviar mensaje</button>
+            </form>
+            <p style="text-align:center; margin-top: 15px;">O contáctanos directamente al número: <strong>+56 9 3497 0831</strong></p>
+        </section>
+    </main>
+    <footer>
+        <p>© 2025 Aislando Futuro - Todos los derechos reservados</p>
+        <p>Contacto: contacto@aislandofuturo.com | +56 9 3497 0831</p>
+    </footer>
+    <script>
+        function validarFormulario() {
+            const nombre = document.getElementById('nombre').value.trim();
+            const correo = document.getElementById('correo').value.trim();
+            const mensaje = document.getElementById('mensaje').value.trim();
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            
+            if (nombre.length < 3) {
+                alert('Por favor, ingresa un nombre válido con al menos 3 caracteres.');
+                return false;
+            }
+            if (!emailRegex.test(correo)) {
+                alert('Por favor, ingresa un correo electrónico válido.');
+                return false;
+            }
+            if (mensaje.length < 10) {
+                alert('El mensaje debe tener al menos 10 caracteres.');
+                return false;
+            }
+            alert('Mensaje enviado correctamente. Nos pondremos en contacto pronto.');
+            return true;
+        }
+    </script>
+</body>
+</html>
